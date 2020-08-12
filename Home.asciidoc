@@ -6,4 +6,4 @@
 :icons: font
 
 
-* Admin manual
+https://github.com/rchemist/release/wiki/%EA%B4%80%EB%A6%AC%EC%9E%90%EB%8F%84%EA%B5%AC[관리자도구]
