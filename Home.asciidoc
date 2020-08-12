@@ -6,4 +6,4 @@
 :icons: font
 
 
-== Admin manual
+* Admin manual
